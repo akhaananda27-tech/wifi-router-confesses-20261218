@@ -1,8 +1,8 @@
 # Wi-Fi Router Confesses
 
 [![make.fun bounty](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?ref=jfeejy4f)
-[![rank](https://make.fun/badge/akhaananda27-tech/wifi-router-confesses-20261218/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?ref=jfeejy4f)
-[![reward](https://make.fun/badge/akhaananda27-tech/wifi-router-confesses-20261218/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?ref=jfeejy4f)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/akhaananda27-tech/wifi-router-confesses-20261218/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?ref=jfeejy4f)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/akhaananda27-tech/wifi-router-confesses-20261218/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?ref=jfeejy4f)
 
 A one-line, deadpan confession from a Wi-Fi router explaining why it dies at
 the worst moment every night — entry for the make.fun bounty
